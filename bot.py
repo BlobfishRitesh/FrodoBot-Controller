@@ -110,8 +110,8 @@ def main() -> None:
         if not move_steps("forward", 10):
             return
 
-        # if not move_steps("right", 10):
-        #     return
+        if not move_steps("right", 10):
+            return
 
         print("Route complete.")
         return
